@@ -13,7 +13,7 @@ A simple Python utility for learning GitHub workflows.
 python calculator.py
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just run with Python 3.
 
